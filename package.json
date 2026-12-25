@@ -1,0 +1,12 @@
+{
+  "name": "casino-odds",
+  "version": "1.0.0",
+  "description": "Exact odds and rules of casino table games in plain JavaScript: blackjack, poker equity, video poker, craps, roulette, baccarat, risk of ruin",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": ["index.mjs", "src"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["casino", "odds", "probability", "blackjack", "poker", "video-poker", "craps", "roulette", "baccarat", "house-edge", "risk-of-ruin"],
+  "homepage": "https://freecasinolounge.com/",
+  "license": "MIT"
+}
